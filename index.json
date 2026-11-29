@@ -82,6 +82,13 @@
    "bytes": 1308244
   },
   {
+   "value": "lark-sos",
+   "label": "LARK / S.O.S. - négy túlélő",
+   "file": "lark-sos.3draft",
+   "kind": "scene",
+   "bytes": 1837892
+  },
+  {
    "value": "mechanics",
    "label": "Mechanics (hinge, rail, pivot, spring, group)",
    "file": "mechanics.3draft",
@@ -185,6 +192,13 @@
    "file": "wyoming-massing.3draft",
    "kind": "scene",
    "bytes": 183768
+  },
+  {
+   "value": "wyoming-open",
+   "label": "Wyoming WU-3463 / Sector 7 — Dockside shift / interior cutaway",
+   "file": "wyoming-open.3draft",
+   "kind": "scene",
+   "bytes": 3831181
   },
   {
    "value": "modular-characters/bodies",
