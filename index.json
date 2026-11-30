@@ -16,14 +16,14 @@
    "label": "Stone bridge",
    "file": "bridge.3draft",
    "kind": "scene",
-   "bytes": 26446
+   "bytes": 23500
   },
   {
    "value": "command-bridge",
    "label": "Command bridge (2 crew at the desk)",
    "file": "command-bridge.3draft",
    "kind": "scene",
-   "bytes": 455569
+   "bytes": 455633
   },
   {
    "value": "deepsky",
@@ -37,7 +37,7 @@
    "label": "EX-27 expedition module",
    "file": "ex27.3draft",
    "kind": "scene",
-   "bytes": 251093
+   "bytes": 251763
   },
   {
    "value": "globe",
@@ -58,28 +58,28 @@
    "label": "LARK–4C — crew and cargo lander",
    "file": "lark-4.3draft",
    "kind": "scene",
-   "bytes": 513010
+   "bytes": 512354
   },
   {
    "value": "lark-4-cutaway",
    "label": "LARK–4C — cargo and quarters cutaway",
    "file": "lark-4-cutaway.3draft",
    "kind": "scene",
-   "bytes": 409413
+   "bytes": 409255
   },
   {
    "value": "lark-4-working",
    "label": "LARK–4 — construction",
    "file": "lark-4-working.3draft",
    "kind": "scene",
-   "bytes": 768542
+   "bytes": 766066
   },
   {
    "value": "lark-4c-accident",
    "label": "LARK–4C accident: the scene at the end of the story",
    "file": "lark-4c-accident.3draft",
    "kind": "scene",
-   "bytes": 1308244
+   "bytes": 1305118
   },
   {
    "value": "lark-sos",
@@ -107,14 +107,14 @@
    "label": "Service bay — crew and droid",
    "file": "service-bay-scaled.3draft",
    "kind": "scene",
-   "bytes": 1151610
+   "bytes": 1030715
   },
   {
    "value": "service-droid",
    "label": "Service droid — 200 cm",
    "file": "service-droid.3draft",
    "kind": "scene",
-   "bytes": 441946
+   "bytes": 321991
   },
   {
    "value": "stars",
@@ -149,49 +149,49 @@
    "label": "TR-74 expedition module",
    "file": "tr74.3draft",
    "kind": "scene",
-   "bytes": 303570
+   "bytes": 303010
   },
   {
    "value": "UP-Explorer-cruise",
    "label": "UP Explorer / Cruise",
    "file": "UP-Explorer-cruise.3draft",
    "kind": "scene",
-   "bytes": 396884
+   "bytes": 395656
   },
   {
    "value": "UP-Explorer-cutaway",
    "label": "UP Explorer / Cutaway",
    "file": "UP-Explorer-cutaway.3draft",
    "kind": "scene",
-   "bytes": 258825
+   "bytes": 257901
   },
   {
    "value": "UP-Explorer-deployed",
    "label": "UP Explorer / Deployed",
    "file": "UP-Explorer-deployed.3draft",
    "kind": "scene",
-   "bytes": 676032
+   "bytes": 674788
   },
   {
    "value": "workshop",
    "label": "VR workshop (carve with bare hands)",
    "file": "workshop.3draft",
    "kind": "scene",
-   "bytes": 449909
+   "bytes": 449969
   },
   {
    "value": "WU-3463-Wyoming-UP-3463",
    "label": "WU-3463 — Wyoming UP 3463",
    "file": "WU-3463-Wyoming-UP-3463.3draft",
    "kind": "scene",
-   "bytes": 507914
+   "bytes": 504538
   },
   {
    "value": "wyoming-massing",
    "label": "WU-3463 Wyoming — principal masses",
    "file": "wyoming-massing.3draft",
    "kind": "scene",
-   "bytes": 183768
+   "bytes": 181840
   },
   {
    "value": "wyoming-open",
