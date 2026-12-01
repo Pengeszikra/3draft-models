@@ -41,4 +41,4 @@ Put the `.3draft` file in, add its line to `index.json`, push. GitHub Pages serv
 
 MIT © 2026 Vívó Péter, except:
 
-- `pomaz-csobanka-drive.3draft`: map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) (its `metadata` names the source). A real-scale (metres) stress test: 7.4 × 5 km of Pomáz and Csobánka, 314 tiles, 273k faces.
+- `pomaz-csobanka-drive.3draft` and `pomaz-csobanka-domborzat-drive.3draft` (the same with the terrain's relief, 337 tiles, 560k faces): map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) (its `metadata` names the source). A real-scale (metres) stress test: 7.4 × 5 km of Pomáz and Csobánka, 314 tiles, 273k faces.

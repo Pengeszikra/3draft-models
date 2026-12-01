@@ -103,6 +103,13 @@
    "bytes": 1534901
   },
   {
+   "value": "pomaz-csobanka-domborzat-drive",
+   "label": "Pomáz–Csobánka drive with terrain (OSM + relief, 7 km, 560k faces — stress test)",
+   "file": "pomaz-csobanka-domborzat-drive.3draft",
+   "kind": "scene",
+   "bytes": 55091968
+  },
+  {
    "value": "pomaz-csobanka-drive",
    "label": "Pomáz–Csobánka drive (OSM, 7 km, 273k faces — stress test)",
    "file": "pomaz-csobanka-drive.3draft",
@@ -150,6 +157,13 @@
    "file": "station-technician.3draft",
    "kind": "scene",
    "bytes": 446017
+  },
+  {
+   "value": "town",
+   "label": "Town (street plan, 62 parts)",
+   "file": "town.3draft",
+   "kind": "scene",
+   "bytes": 87408
   },
   {
    "value": "tr74",
