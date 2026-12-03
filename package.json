@@ -1,0 +1,12 @@
+{
+  "name": "3draft-models",
+  "private": true,
+  "description": "The shared model library of 3Draft, Spider Paint, spi3der and the Rust ports",
+  "type": "module",
+  "scripts": {
+    "index": "node tools/index.mjs",
+    "check": "node tools/index.mjs --check",
+    "release": "node tools/release.mjs"
+  },
+  "license": "MIT"
+}

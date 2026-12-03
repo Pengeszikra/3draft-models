@@ -1,489 +1,553 @@
 {
- "format": "3draft-models",
- "version": 1,
- "base": "https://pengeszikra.github.io/3draft-models/",
- "about": "Shared 3Draft models for Spider Paint, spi3der and the Rust ports. Every file is JSON with a \"format\" field; the extension is .3draft.",
- "scenes": [
-  {
-   "value": "betterman",
-   "label": "Betterman (pose him: J)",
-   "file": "betterman.3draft",
-   "kind": "scene",
-   "bytes": 77620
-  },
-  {
-   "value": "bridge",
-   "label": "Stone bridge",
-   "file": "bridge.3draft",
-   "kind": "scene",
-   "bytes": 23500
-  },
-  {
-   "value": "command-bridge",
-   "label": "Command bridge (2 crew at the desk)",
-   "file": "command-bridge.3draft",
-   "kind": "scene",
-   "bytes": 455633
-  },
-  {
-   "value": "deepsky",
-   "label": "Deep sky (1000 galaxies, 400 black holes, 3000 stars)",
-   "file": "deepsky.3draft",
-   "kind": "scene",
-   "bytes": 2705925
-  },
-  {
-   "value": "ex27",
-   "label": "EX-27 expedition module",
-   "file": "ex27.3draft",
-   "kind": "scene",
-   "bytes": 251763
-  },
-  {
-   "value": "globe",
-   "label": "Globe",
-   "file": "globe.3draft",
-   "kind": "scene",
-   "bytes": 1546377
-  },
-  {
-   "value": "human",
-   "label": "Low poly human",
-   "file": "human.3draft",
-   "kind": "scene",
-   "bytes": 16792
-  },
-  {
-   "value": "lark-4",
-   "label": "LARK–4C — crew and cargo lander",
-   "file": "lark-4.3draft",
-   "kind": "scene",
-   "bytes": 512354
-  },
-  {
-   "value": "lark-4-cutaway",
-   "label": "LARK–4C — cargo and quarters cutaway",
-   "file": "lark-4-cutaway.3draft",
-   "kind": "scene",
-   "bytes": 409255
-  },
-  {
-   "value": "lark-4-working",
-   "label": "LARK–4 — construction",
-   "file": "lark-4-working.3draft",
-   "kind": "scene",
-   "bytes": 766066
-  },
-  {
-   "value": "lark-4c-accident",
-   "label": "LARK–4C accident: the scene at the end of the story",
-   "file": "lark-4c-accident.3draft",
-   "kind": "scene",
-   "bytes": 1305118
-  },
-  {
-   "value": "lark-sos",
-   "label": "LARK / S.O.S. - négy túlélő",
-   "file": "lark-sos.3draft",
-   "kind": "scene",
-   "bytes": 1837892
-  },
-  {
-   "value": "mechanics",
-   "label": "Mechanics (hinge, rail, pivot, spring, group)",
-   "file": "mechanics.3draft",
-   "kind": "scene",
-   "bytes": 13985
-  },
-  {
-   "value": "milkyway",
-   "label": "Milky Way (30 000 super-stars)",
-   "file": "milkyway.3draft",
-   "kind": "scene",
-   "bytes": 1534901
-  },
-  {
-   "value": "pomaz-csobanka-domborzat-drive",
-   "label": "Pomáz–Csobánka drive with terrain (OSM + relief, 7 km, 560k faces — stress test)",
-   "file": "pomaz-csobanka-domborzat-drive.3draft",
-   "kind": "scene",
-   "bytes": 55091968
-  },
-  {
-   "value": "pomaz-csobanka-drive",
-   "label": "Pomáz–Csobánka drive (OSM, 7 km, 273k faces — stress test)",
-   "file": "pomaz-csobanka-drive.3draft",
-   "kind": "scene",
-   "bytes": 27828183
-  },
-  {
-   "value": "service-bay-scaled",
-   "label": "Service bay — crew and droid",
-   "file": "service-bay-scaled.3draft",
-   "kind": "scene",
-   "bytes": 1030715
-  },
-  {
-   "value": "service-droid",
-   "label": "Service droid — 200 cm",
-   "file": "service-droid.3draft",
-   "kind": "scene",
-   "bytes": 321991
-  },
-  {
-   "value": "stars",
-   "label": "Stars (500 nearest)",
-   "file": "stars.3draft",
-   "kind": "scene",
-   "bytes": 507715
-  },
-  {
-   "value": "stars-plain",
-   "label": "Stars (300) + 100 galaxies (point glow)",
-   "file": "stars-plain.3draft",
-   "kind": "scene",
-   "bytes": 615300
-  },
-  {
-   "value": "station-screen",
-   "label": "Station screen (a scene on a face)",
-   "file": "station-screen.3draft",
-   "kind": "scene",
-   "bytes": 2507
-  },
-  {
-   "value": "station-technician",
-   "label": "Station technician — 170 cm",
-   "file": "station-technician.3draft",
-   "kind": "scene",
-   "bytes": 446017
-  },
-  {
-   "value": "town",
-   "label": "Town (street plan, 62 parts)",
-   "file": "town.3draft",
-   "kind": "scene",
-   "bytes": 87408
-  },
-  {
-   "value": "tr74",
-   "label": "TR-74 expedition module",
-   "file": "tr74.3draft",
-   "kind": "scene",
-   "bytes": 303010
-  },
-  {
-   "value": "UP-Explorer-cruise",
-   "label": "UP Explorer / Cruise",
-   "file": "UP-Explorer-cruise.3draft",
-   "kind": "scene",
-   "bytes": 395656
-  },
-  {
-   "value": "UP-Explorer-cutaway",
-   "label": "UP Explorer / Cutaway",
-   "file": "UP-Explorer-cutaway.3draft",
-   "kind": "scene",
-   "bytes": 257901
-  },
-  {
-   "value": "UP-Explorer-deployed",
-   "label": "UP Explorer / Deployed",
-   "file": "UP-Explorer-deployed.3draft",
-   "kind": "scene",
-   "bytes": 674788
-  },
-  {
-   "value": "workshop",
-   "label": "VR workshop (carve with bare hands)",
-   "file": "workshop.3draft",
-   "kind": "scene",
-   "bytes": 449969
-  },
-  {
-   "value": "WU-3463-Wyoming-UP-3463",
-   "label": "WU-3463 — Wyoming UP 3463",
-   "file": "WU-3463-Wyoming-UP-3463.3draft",
-   "kind": "scene",
-   "bytes": 504538
-  },
-  {
-   "value": "wyoming-massing",
-   "label": "WU-3463 Wyoming — principal masses",
-   "file": "wyoming-massing.3draft",
-   "kind": "scene",
-   "bytes": 181840
-  },
-  {
-   "value": "wyoming-open",
-   "label": "Wyoming WU-3463 / Sector 7 — Dockside shift / interior cutaway",
-   "file": "wyoming-open.3draft",
-   "kind": "scene",
-   "bytes": 3831181
-  },
-  {
-   "value": "modular-characters/bodies",
-   "label": "Modules: bodies",
-   "file": "modular-characters/bodies.3draft",
-   "kind": "scene",
-   "bytes": 178585,
-   "group": "modular characters"
-  },
-  {
-   "value": "modular-characters/dockhand",
-   "label": "Modular / Dockhand",
-   "file": "modular-characters/dockhand.3draft",
-   "kind": "scene",
-   "bytes": 39465,
-   "group": "modular characters"
-  },
-  {
-   "value": "modular-characters/fat-resident",
-   "label": "Modular / Fat resident",
-   "file": "modular-characters/fat-resident.3draft",
-   "kind": "scene",
-   "bytes": 38079,
-   "group": "modular characters"
-  },
-  {
-   "value": "modular-characters/fat-technician",
-   "label": "Modular / Fat technician",
-   "file": "modular-characters/fat-technician.3draft",
-   "kind": "scene",
-   "bytes": 31570,
-   "group": "modular characters"
-  },
-  {
-   "value": "modular-characters/field-tech",
-   "label": "Modular / Field technician",
-   "file": "modular-characters/field-tech.3draft",
-   "kind": "scene",
-   "bytes": 39380,
-   "group": "modular characters"
-  },
-  {
-   "value": "modular-characters/heads",
-   "label": "Modules: heads, faces, hair",
-   "file": "modular-characters/heads.3draft",
-   "kind": "scene",
-   "bytes": 1551704,
-   "group": "modular characters"
-  },
-  {
-   "value": "modular-characters/host",
-   "label": "Modular / Canteen host",
-   "file": "modular-characters/host.3draft",
-   "kind": "scene",
-   "bytes": 33449,
-   "group": "modular characters"
-  },
-  {
-   "value": "modular-characters/lineup",
-   "label": "Line-up: 22 modular characters",
-   "file": "modular-characters/lineup.3draft",
-   "kind": "scene",
-   "bytes": 566514,
-   "group": "modular characters"
-  },
-  {
-   "value": "modular-characters/mechanic",
-   "label": "Modular / Senior mechanic",
-   "file": "modular-characters/mechanic.3draft",
-   "kind": "scene",
-   "bytes": 34468,
-   "group": "modular characters"
-  },
-  {
-   "value": "modular-characters/mission-lead",
-   "label": "Modular / Mission lead",
-   "file": "modular-characters/mission-lead.3draft",
-   "kind": "scene",
-   "bytes": 32908,
-   "group": "modular characters"
-  },
-  {
-   "value": "modular-characters/navigator",
-   "label": "Modular / Navigator",
-   "file": "modular-characters/navigator.3draft",
-   "kind": "scene",
-   "bytes": 37358,
-   "group": "modular characters"
-  },
-  {
-   "value": "modular-characters/parts",
-   "label": "Modules: tops, bottoms, shoes, accessories",
-   "file": "modular-characters/parts.3draft",
-   "kind": "scene",
-   "bytes": 37427,
-   "group": "modular characters"
-  },
-  {
-   "value": "modular-characters/researcher",
-   "label": "Modular / Researcher",
-   "file": "modular-characters/researcher.3draft",
-   "kind": "scene",
-   "bytes": 45042,
-   "group": "modular characters"
-  },
-  {
-   "value": "modular-characters/resident",
-   "label": "Modular / Station resident",
-   "file": "modular-characters/resident.3draft",
-   "kind": "scene",
-   "bytes": 35888,
-   "group": "modular characters"
-  },
-  {
-   "value": "modular-characters/robot-loader",
-   "label": "Modular / LD-2 / Dock loader",
-   "file": "modular-characters/robot-loader.3draft",
-   "kind": "scene",
-   "bytes": 40809,
-   "group": "modular characters"
-  },
-  {
-   "value": "modular-characters/robot-maintenance",
-   "label": "Modular / MX-4 / Repair unit",
-   "file": "modular-characters/robot-maintenance.3draft",
-   "kind": "scene",
-   "bytes": 42692,
-   "group": "modular characters"
-  },
-  {
-   "value": "modular-characters/robot-scout",
-   "label": "Modular / SC-1 / Scout",
-   "file": "modular-characters/robot-scout.3draft",
-   "kind": "scene",
-   "bytes": 43700,
-   "group": "modular characters"
-  },
-  {
-   "value": "modular-characters/robot-service",
-   "label": "Modular / SV-3 / Service unit",
-   "file": "modular-characters/robot-service.3draft",
-   "kind": "scene",
-   "bytes": 37250,
-   "group": "modular characters"
-  },
-  {
-   "value": "modular-characters/robots",
-   "label": "Modular robots / droids (4)",
-   "file": "modular-characters/robots.3draft",
-   "kind": "scene",
-   "bytes": 206047,
-   "group": "modular characters"
-  },
-  {
-   "value": "modular-characters/thin-resident",
-   "label": "Modular / Thin resident",
-   "file": "modular-characters/thin-resident.3draft",
-   "kind": "scene",
-   "bytes": 38365,
-   "group": "modular characters"
-  },
-  {
-   "value": "modular-characters/thin-technician",
-   "label": "Modular / Thin technician",
-   "file": "modular-characters/thin-technician.3draft",
-   "kind": "scene",
-   "bytes": 31938,
-   "group": "modular characters"
-  },
-  {
-   "value": "modular-characters/woman-commander",
-   "label": "Modular / Mission commander",
-   "file": "modular-characters/woman-commander.3draft",
-   "kind": "scene",
-   "bytes": 31072,
-   "group": "modular characters"
-  },
-  {
-   "value": "modular-characters/woman-engineer",
-   "label": "Modular / Systems engineer",
-   "file": "modular-characters/woman-engineer.3draft",
-   "kind": "scene",
-   "bytes": 41590,
-   "group": "modular characters"
-  },
-  {
-   "value": "modular-characters/woman-medic",
-   "label": "Modular / Station medic",
-   "file": "modular-characters/woman-medic.3draft",
-   "kind": "scene",
-   "bytes": 47554,
-   "group": "modular characters"
-  },
-  {
-   "value": "modular-characters/woman-resident",
-   "label": "Modular / Senior resident",
-   "file": "modular-characters/woman-resident.3draft",
-   "kind": "scene",
-   "bytes": 34100,
-   "group": "modular characters"
-  },
-  {
-   "value": "modular-characters/women",
-   "label": "Modular women (4)",
-   "file": "modular-characters/women.3draft",
-   "kind": "scene",
-   "bytes": 251816,
-   "group": "modular characters"
-  },
-  {
-   "value": "game:fifth-percent",
-   "label": "Fifth Percent: the starship bridge in the Deep Sky",
-   "file": "fifth-percent-game.3draft",
-   "kind": "game",
-   "bytes": 501,
-   "group": "games (format 3draft-game)"
-  },
-  {
-   "value": "game:lark",
-   "label": "Lark in the Deep Sky: the LARK-4 as the starship (VR: fly it with the hands)",
-   "file": "lark-game.3draft",
-   "kind": "game",
-   "bytes": 635,
-   "group": "games (format 3draft-game)"
-  },
-  {
-   "value": "sky:trappist-1",
-   "label": "TRAPPIST-1 (7 planets, 40 ly)",
-   "file": "trappist-1-sky.3draft",
-   "kind": "sky",
-   "bytes": 1695,
-   "group": "sky catalogues (format 3draft-sky: sky.md)"
-  },
-  {
-   "value": "story:lark-4",
-   "label": "Story: LARK–4C lander build (746 steps)",
-   "file": "lark-4-story.3draft",
-   "kind": "story",
-   "bytes": 1952501,
-   "group": "stories"
-  },
-  {
-   "value": "story:lark-4c-accident",
-   "label": "Story: LARK–4C / LAST LIGHT",
-   "file": "lark-4c-accident-story.3draft",
-   "kind": "story",
-   "bytes": 6033447,
-   "group": "stories"
-  },
-  {
-   "value": "story:spider-build-example",
-   "label": "Story: independent tracks (3 steps)",
-   "file": "spider-build-example-story.3draft",
-   "kind": "story",
-   "bytes": 7267,
-   "group": "stories"
-  },
-  {
-   "value": "story:spider-sculpt",
-   "label": "Story: working with solids",
-   "file": "spider-sculpt-story.3draft",
-   "kind": "story",
-   "bytes": 580972,
-   "group": "stories"
-  }
- ]
+  "format": "3draft-models",
+  "version": 1,
+  "base": "https://pengeszikra.github.io/3draft-models/",
+  "about": "Shared 3Draft models for Spider Paint, spi3der and the Rust ports. Every file is JSON with a \"format\" field; the extension is .3draft.",
+  "scenes": [
+    {
+      "value": "betterman",
+      "label": "Betterman (pose him: J)",
+      "file": "betterman.3draft",
+      "kind": "scene",
+      "bytes": 77620,
+      "version": 1
+    },
+    {
+      "value": "bridge",
+      "label": "Stone bridge",
+      "file": "bridge.3draft",
+      "kind": "scene",
+      "bytes": 23500,
+      "version": 1
+    },
+    {
+      "value": "command-bridge",
+      "label": "Command bridge (2 crew at the desk)",
+      "file": "command-bridge.3draft",
+      "kind": "scene",
+      "bytes": 455633,
+      "version": 1
+    },
+    {
+      "value": "deepsky",
+      "label": "Deep sky (1000 galaxies, 400 black holes, 3000 stars)",
+      "file": "deepsky.3draft",
+      "kind": "scene",
+      "bytes": 2705925,
+      "version": 2
+    },
+    {
+      "value": "ex27",
+      "label": "EX-27 expedition module",
+      "file": "ex27.3draft",
+      "kind": "scene",
+      "bytes": 251763,
+      "version": 1
+    },
+    {
+      "value": "globe",
+      "label": "Globe",
+      "file": "globe.3draft",
+      "kind": "scene",
+      "bytes": 1546377,
+      "version": 1
+    },
+    {
+      "value": "human",
+      "label": "Low poly human",
+      "file": "human.3draft",
+      "kind": "scene",
+      "bytes": 16792,
+      "version": 1
+    },
+    {
+      "value": "lark-4",
+      "label": "LARK–4C — crew and cargo lander",
+      "file": "lark-4.3draft",
+      "kind": "scene",
+      "bytes": 512354,
+      "version": 2
+    },
+    {
+      "value": "lark-4-cutaway",
+      "label": "LARK–4C — cargo and quarters cutaway",
+      "file": "lark-4-cutaway.3draft",
+      "kind": "scene",
+      "bytes": 409255,
+      "version": 2
+    },
+    {
+      "value": "lark-4-working",
+      "label": "LARK–4 — construction",
+      "file": "lark-4-working.3draft",
+      "kind": "scene",
+      "bytes": 766066,
+      "version": 1
+    },
+    {
+      "value": "lark-4c-accident",
+      "label": "LARK–4C accident: the scene at the end of the story",
+      "file": "lark-4c-accident.3draft",
+      "kind": "scene",
+      "bytes": 1305118,
+      "version": 2
+    },
+    {
+      "value": "lark-sos",
+      "label": "LARK / S.O.S. - négy túlélő",
+      "file": "lark-sos.3draft",
+      "kind": "scene",
+      "bytes": 1837892,
+      "version": 2
+    },
+    {
+      "value": "mechanics",
+      "label": "Mechanics (hinge, rail, pivot, spring, group)",
+      "file": "mechanics.3draft",
+      "kind": "scene",
+      "bytes": 13985,
+      "version": 1
+    },
+    {
+      "value": "milkyway",
+      "label": "Milky Way (30 000 super-stars)",
+      "file": "milkyway.3draft",
+      "kind": "scene",
+      "bytes": 1534901,
+      "version": 2
+    },
+    {
+      "value": "pomaz-csobanka-domborzat-drive",
+      "label": "Pomáz–Csobánka drive with terrain (OSM + relief, 7 km, 560k faces — stress test)",
+      "file": "pomaz-csobanka-domborzat-drive.3draft",
+      "kind": "scene",
+      "bytes": 55091968,
+      "version": 1
+    },
+    {
+      "value": "pomaz-csobanka-drive",
+      "label": "Pomáz–Csobánka drive (OSM, 7 km, 273k faces — stress test)",
+      "file": "pomaz-csobanka-drive.3draft",
+      "kind": "scene",
+      "bytes": 27828183,
+      "version": 1
+    },
+    {
+      "value": "service-bay-scaled",
+      "label": "Service bay — crew and droid",
+      "file": "service-bay-scaled.3draft",
+      "kind": "scene",
+      "bytes": 1030715,
+      "version": 1
+    },
+    {
+      "value": "service-droid",
+      "label": "Service droid — 200 cm",
+      "file": "service-droid.3draft",
+      "kind": "scene",
+      "bytes": 321991,
+      "version": 1
+    },
+    {
+      "value": "stars",
+      "label": "Stars (500 nearest)",
+      "file": "stars.3draft",
+      "kind": "scene",
+      "bytes": 507715,
+      "version": 2
+    },
+    {
+      "value": "stars-plain",
+      "label": "Stars (300) + 100 galaxies (point glow)",
+      "file": "stars-plain.3draft",
+      "kind": "scene",
+      "bytes": 615300,
+      "version": 2
+    },
+    {
+      "value": "station-screen",
+      "label": "Station screen (a scene on a face)",
+      "file": "station-screen.3draft",
+      "kind": "scene",
+      "bytes": 2507,
+      "version": 1
+    },
+    {
+      "value": "station-technician",
+      "label": "Station technician — 170 cm",
+      "file": "station-technician.3draft",
+      "kind": "scene",
+      "bytes": 446017,
+      "version": 1
+    },
+    {
+      "value": "town",
+      "label": "Town (street plan, 62 parts)",
+      "file": "town.3draft",
+      "kind": "scene",
+      "bytes": 87408,
+      "version": 1
+    },
+    {
+      "value": "tr74",
+      "label": "TR-74 expedition module",
+      "file": "tr74.3draft",
+      "kind": "scene",
+      "bytes": 303010,
+      "version": 1
+    },
+    {
+      "value": "UP-Explorer-cruise",
+      "label": "UP Explorer / Cruise",
+      "file": "UP-Explorer-cruise.3draft",
+      "kind": "scene",
+      "bytes": 395656,
+      "version": 1
+    },
+    {
+      "value": "UP-Explorer-cutaway",
+      "label": "UP Explorer / Cutaway",
+      "file": "UP-Explorer-cutaway.3draft",
+      "kind": "scene",
+      "bytes": 257901,
+      "version": 1
+    },
+    {
+      "value": "UP-Explorer-deployed",
+      "label": "UP Explorer / Deployed",
+      "file": "UP-Explorer-deployed.3draft",
+      "kind": "scene",
+      "bytes": 674788,
+      "version": 1
+    },
+    {
+      "value": "workshop",
+      "label": "VR workshop (carve with bare hands)",
+      "file": "workshop.3draft",
+      "kind": "scene",
+      "bytes": 449969,
+      "version": 1
+    },
+    {
+      "value": "WU-3463-Wyoming-UP-3463",
+      "label": "WU-3463 — Wyoming UP 3463",
+      "file": "WU-3463-Wyoming-UP-3463.3draft",
+      "kind": "scene",
+      "bytes": 504538,
+      "version": 1
+    },
+    {
+      "value": "wyoming-massing",
+      "label": "WU-3463 Wyoming — principal masses",
+      "file": "wyoming-massing.3draft",
+      "kind": "scene",
+      "bytes": 181840,
+      "version": 2
+    },
+    {
+      "value": "wyoming-open",
+      "label": "Wyoming WU-3463 / Sector 7 — Dockside shift / interior cutaway",
+      "file": "wyoming-open.3draft",
+      "kind": "scene",
+      "bytes": 3831181,
+      "version": 2
+    },
+    {
+      "value": "modular-characters/bodies",
+      "label": "Modules: bodies",
+      "file": "modular-characters/bodies.3draft",
+      "kind": "scene",
+      "bytes": 178585,
+      "group": "modular characters",
+      "version": 2
+    },
+    {
+      "value": "modular-characters/dockhand",
+      "label": "Modular / Dockhand",
+      "file": "modular-characters/dockhand.3draft",
+      "kind": "scene",
+      "bytes": 39465,
+      "group": "modular characters",
+      "version": 2
+    },
+    {
+      "value": "modular-characters/fat-resident",
+      "label": "Modular / Fat resident",
+      "file": "modular-characters/fat-resident.3draft",
+      "kind": "scene",
+      "bytes": 38079,
+      "group": "modular characters",
+      "version": 2
+    },
+    {
+      "value": "modular-characters/fat-technician",
+      "label": "Modular / Fat technician",
+      "file": "modular-characters/fat-technician.3draft",
+      "kind": "scene",
+      "bytes": 31570,
+      "group": "modular characters",
+      "version": 2
+    },
+    {
+      "value": "modular-characters/field-tech",
+      "label": "Modular / Field technician",
+      "file": "modular-characters/field-tech.3draft",
+      "kind": "scene",
+      "bytes": 39380,
+      "group": "modular characters",
+      "version": 2
+    },
+    {
+      "value": "modular-characters/heads",
+      "label": "Modules: heads, faces, hair",
+      "file": "modular-characters/heads.3draft",
+      "kind": "scene",
+      "bytes": 1551704,
+      "group": "modular characters",
+      "version": 2
+    },
+    {
+      "value": "modular-characters/host",
+      "label": "Modular / Canteen host",
+      "file": "modular-characters/host.3draft",
+      "kind": "scene",
+      "bytes": 33449,
+      "group": "modular characters",
+      "version": 2
+    },
+    {
+      "value": "modular-characters/lineup",
+      "label": "Line-up: 22 modular characters",
+      "file": "modular-characters/lineup.3draft",
+      "kind": "scene",
+      "bytes": 566514,
+      "group": "modular characters",
+      "version": 2
+    },
+    {
+      "value": "modular-characters/mechanic",
+      "label": "Modular / Senior mechanic",
+      "file": "modular-characters/mechanic.3draft",
+      "kind": "scene",
+      "bytes": 34468,
+      "group": "modular characters",
+      "version": 2
+    },
+    {
+      "value": "modular-characters/mission-lead",
+      "label": "Modular / Mission lead",
+      "file": "modular-characters/mission-lead.3draft",
+      "kind": "scene",
+      "bytes": 32908,
+      "group": "modular characters",
+      "version": 2
+    },
+    {
+      "value": "modular-characters/navigator",
+      "label": "Modular / Navigator",
+      "file": "modular-characters/navigator.3draft",
+      "kind": "scene",
+      "bytes": 37358,
+      "group": "modular characters",
+      "version": 2
+    },
+    {
+      "value": "modular-characters/parts",
+      "label": "Modules: tops, bottoms, shoes, accessories",
+      "file": "modular-characters/parts.3draft",
+      "kind": "scene",
+      "bytes": 37427,
+      "group": "modular characters",
+      "version": 2
+    },
+    {
+      "value": "modular-characters/researcher",
+      "label": "Modular / Researcher",
+      "file": "modular-characters/researcher.3draft",
+      "kind": "scene",
+      "bytes": 45042,
+      "group": "modular characters",
+      "version": 2
+    },
+    {
+      "value": "modular-characters/resident",
+      "label": "Modular / Station resident",
+      "file": "modular-characters/resident.3draft",
+      "kind": "scene",
+      "bytes": 35888,
+      "group": "modular characters",
+      "version": 2
+    },
+    {
+      "value": "modular-characters/robot-loader",
+      "label": "Modular / LD-2 / Dock loader",
+      "file": "modular-characters/robot-loader.3draft",
+      "kind": "scene",
+      "bytes": 40809,
+      "group": "modular characters",
+      "version": 2
+    },
+    {
+      "value": "modular-characters/robot-maintenance",
+      "label": "Modular / MX-4 / Repair unit",
+      "file": "modular-characters/robot-maintenance.3draft",
+      "kind": "scene",
+      "bytes": 42692,
+      "group": "modular characters",
+      "version": 2
+    },
+    {
+      "value": "modular-characters/robot-scout",
+      "label": "Modular / SC-1 / Scout",
+      "file": "modular-characters/robot-scout.3draft",
+      "kind": "scene",
+      "bytes": 43700,
+      "group": "modular characters",
+      "version": 2
+    },
+    {
+      "value": "modular-characters/robot-service",
+      "label": "Modular / SV-3 / Service unit",
+      "file": "modular-characters/robot-service.3draft",
+      "kind": "scene",
+      "bytes": 37250,
+      "group": "modular characters",
+      "version": 2
+    },
+    {
+      "value": "modular-characters/robots",
+      "label": "Modular robots / droids (4)",
+      "file": "modular-characters/robots.3draft",
+      "kind": "scene",
+      "bytes": 206047,
+      "group": "modular characters",
+      "version": 2
+    },
+    {
+      "value": "modular-characters/thin-resident",
+      "label": "Modular / Thin resident",
+      "file": "modular-characters/thin-resident.3draft",
+      "kind": "scene",
+      "bytes": 38365,
+      "group": "modular characters",
+      "version": 2
+    },
+    {
+      "value": "modular-characters/thin-technician",
+      "label": "Modular / Thin technician",
+      "file": "modular-characters/thin-technician.3draft",
+      "kind": "scene",
+      "bytes": 31938,
+      "group": "modular characters",
+      "version": 2
+    },
+    {
+      "value": "modular-characters/woman-commander",
+      "label": "Modular / Mission commander",
+      "file": "modular-characters/woman-commander.3draft",
+      "kind": "scene",
+      "bytes": 31072,
+      "group": "modular characters",
+      "version": 2
+    },
+    {
+      "value": "modular-characters/woman-engineer",
+      "label": "Modular / Systems engineer",
+      "file": "modular-characters/woman-engineer.3draft",
+      "kind": "scene",
+      "bytes": 41590,
+      "group": "modular characters",
+      "version": 2
+    },
+    {
+      "value": "modular-characters/woman-medic",
+      "label": "Modular / Station medic",
+      "file": "modular-characters/woman-medic.3draft",
+      "kind": "scene",
+      "bytes": 47554,
+      "group": "modular characters",
+      "version": 2
+    },
+    {
+      "value": "modular-characters/woman-resident",
+      "label": "Modular / Senior resident",
+      "file": "modular-characters/woman-resident.3draft",
+      "kind": "scene",
+      "bytes": 34100,
+      "group": "modular characters",
+      "version": 2
+    },
+    {
+      "value": "modular-characters/women",
+      "label": "Modular women (4)",
+      "file": "modular-characters/women.3draft",
+      "kind": "scene",
+      "bytes": 251816,
+      "group": "modular characters",
+      "version": 2
+    },
+    {
+      "value": "game:fifth-percent",
+      "label": "Fifth Percent: the starship bridge in the Deep Sky",
+      "file": "fifth-percent-game.3draft",
+      "kind": "game",
+      "bytes": 501,
+      "group": "games (format 3draft-game)",
+      "version": 1
+    },
+    {
+      "value": "game:lark",
+      "label": "Lark in the Deep Sky: the LARK-4 as the starship (VR: fly it with the hands)",
+      "file": "lark-game.3draft",
+      "kind": "game",
+      "bytes": 635,
+      "group": "games (format 3draft-game)",
+      "version": 1
+    },
+    {
+      "value": "sky:trappist-1",
+      "label": "TRAPPIST-1 (7 planets, 40 ly)",
+      "file": "trappist-1-sky.3draft",
+      "kind": "sky",
+      "bytes": 1695,
+      "group": "sky catalogues (format 3draft-sky: sky.md)",
+      "version": 1
+    },
+    {
+      "value": "story:lark-4",
+      "label": "Story: LARK–4C lander build (746 steps)",
+      "file": "lark-4-story.3draft",
+      "kind": "story",
+      "bytes": 1952501,
+      "group": "stories",
+      "version": 2
+    },
+    {
+      "value": "story:lark-4c-accident",
+      "label": "Story: LARK–4C / LAST LIGHT",
+      "file": "lark-4c-accident-story.3draft",
+      "kind": "story",
+      "bytes": 6033447,
+      "group": "stories",
+      "version": 2
+    },
+    {
+      "value": "story:spider-build-example",
+      "label": "Story: independent tracks (3 steps)",
+      "file": "spider-build-example-story.3draft",
+      "kind": "story",
+      "bytes": 7267,
+      "group": "stories",
+      "version": 2
+    },
+    {
+      "value": "story:spider-sculpt",
+      "label": "Story: working with solids",
+      "file": "spider-sculpt-story.3draft",
+      "kind": "story",
+      "bytes": 580972,
+      "group": "stories",
+      "version": 2
+    }
+  ]
 }

@@ -1,0 +1,53 @@
+# Publishes the model library on GitHub Pages from every push to main: index.json must match the files (npm run release
+# keeps it so), and the Git LFS files (the big models) are checked out as real files, so Pages serves them too.
+# One-time setting: Settings → Pages → Build and deployment → Source: GitHub Actions.
+name: Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      # the LFS files: from the cache when they are the same as last time (it saves the LFS download quota)
+      - name: LFS file list
+        run: git lfs ls-files --long | sort > .lfs-files
+      - uses: actions/cache@v4
+        with:
+          path: .git/lfs
+          key: lfs-${{ hashFiles('.lfs-files') }}
+          restore-keys: lfs-
+      - name: LFS files
+        run: git lfs pull
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: index.json matches the files
+        run: node tools/index.mjs --check
+      - name: The site (no tools, no git)
+        run: |
+          mkdir -p _site
+          rsync -a --exclude .git --exclude .github --exclude tools --exclude .lfs-files --exclude _site --exclude package.json ./ _site/
+          touch _site/.nojekyll
+          du -sh _site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
