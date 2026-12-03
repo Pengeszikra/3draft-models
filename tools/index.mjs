@@ -4,7 +4,7 @@
 //   node tools/index.mjs           write index.json
 //   node tools/index.mjs --check   only check that index.json is up to date (exit 1 if not: the CI runs this)
 //
-// Every *.3draft in the repository root and in its folders (not authoring/, not dot folders) is read and checked: it must be
+// Every *.3draft in the repository root and in its folders (not authoring/, not dot folders, nothing .gitignore leaves out) is read and checked: it must be
 // JSON with a `format`. Its entry:
 //   kind   from the format: 3draft-scene → scene, 3draft-game → game, 3draft-sky → sky, spider-build-tutorial → story
 //   value  the name the programs use: scene `name` (`folder/name` in a folder), `game:name` (the file `name-game.3draft`),
@@ -16,6 +16,7 @@
 // Order: the root's scenes, the folders' scenes, then games, skies, stories; by value inside (case does not count).
 import { readdirSync, readFileSync, statSync, writeFileSync, existsSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
+import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 export const ROOT = fileURLToPath(new URL('..', import.meta.url));
@@ -30,9 +31,18 @@ const HEAD = {
   about: 'Shared 3Draft models for Spider Paint, spi3der and the Rust ports. Every file is JSON with a "format" field; the extension is .3draft.',
 };
 
-/** Every .3draft file under root (relative paths, `/` separated). */
+/** Every .3draft file under root (relative paths, `/` separated), except what .gitignore leaves out (_locals/ and the like). */
 export const modelFiles = (root = ROOT) => {
   const out = [];
+  try {
+    const listed = execFileSync('git', ['ls-files', '-z', '--cached', '--others', '--exclude-standard', '--', '*.3draft'], { cwd: root, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'], maxBuffer: 1 << 26 });
+    for (const f of listed.split('\0')) {
+      const parts = f.split('/');
+      if (!f || parts.some((n, i) => n.startsWith('.') || (i < parts.length - 1 && SKIP.has(n))) || !existsSync(join(root, f))) continue;
+      out.push(f);
+    }
+    return [...new Set(out)];
+  } catch {} // not a git checkout: every file below
   const walk = (dir) => {
     for (const name of readdirSync(dir)) {
       if (name.startsWith('.') || SKIP.has(name)) continue;
