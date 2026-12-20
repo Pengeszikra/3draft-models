@@ -5,277 +5,412 @@
   "about": "Shared 3Draft models for Spider Paint, spi3der and the Rust ports. Every file is JSON with a \"format\" field; the extension is .3draft.",
   "scenes": [
     {
+      "value": "Aster",
+      "label": "Aster",
+      "file": "Aster.3draft",
+      "kind": "scene",
+      "bytes": 856171,
+      "version": 3
+    },
+    {
+      "value": "Aster-cut",
+      "label": "Aster-cut",
+      "file": "Aster-cut.3draft",
+      "kind": "scene",
+      "bytes": 487753,
+      "version": 3
+    },
+    {
       "value": "betterman",
       "label": "Betterman (pose him: J)",
       "file": "betterman.3draft",
       "kind": "scene",
-      "bytes": 77620,
-      "version": 1
+      "bytes": 30759,
+      "version": 3
     },
     {
       "value": "bridge",
       "label": "Stone bridge",
       "file": "bridge.3draft",
       "kind": "scene",
-      "bytes": 23500,
-      "version": 1
+      "bytes": 19068,
+      "version": 3
+    },
+    {
+      "value": "cesna",
+      "label": "cesna",
+      "file": "cesna.3draft",
+      "kind": "scene",
+      "bytes": 24345,
+      "version": 3
+    },
+    {
+      "value": "classic-pickup",
+      "label": "classic-pickup",
+      "file": "classic-pickup.3draft",
+      "kind": "scene",
+      "bytes": 597003,
+      "version": 3
     },
     {
       "value": "coffe-cup-2",
       "label": "coffe-cup-2",
       "file": "coffe-cup-2.3draft",
       "kind": "scene",
-      "bytes": 4981,
-      "version": 1
+      "bytes": 2479,
+      "version": 3
     },
     {
-      "value": "command-bridge",
-      "label": "Command bridge (2 crew at the desk)",
-      "file": "command-bridge.3draft",
+      "value": "core",
+      "label": "core",
+      "file": "core.3draft",
       "kind": "scene",
-      "bytes": 455633,
-      "version": 1
+      "bytes": 574690,
+      "version": 3
+    },
+    {
+      "value": "Cutaway",
+      "label": "Cutaway",
+      "file": "Cutaway.3draft",
+      "kind": "scene",
+      "bytes": 248766,
+      "version": 3
     },
     {
       "value": "deepsky",
       "label": "Deep sky (1000 galaxies, 400 black holes, 3000 stars)",
       "file": "deepsky.3draft",
       "kind": "scene",
-      "bytes": 2705925,
-      "version": 2
+      "bytes": 2473411,
+      "version": 3
     },
     {
       "value": "droopship",
       "label": "droopship",
       "file": "droopship.3draft",
       "kind": "scene",
-      "bytes": 21135,
-      "version": 1
+      "bytes": 11140,
+      "version": 3
     },
     {
       "value": "ex27",
       "label": "EX-27 expedition module",
       "file": "ex27.3draft",
       "kind": "scene",
-      "bytes": 251763,
-      "version": 1
+      "bytes": 189504,
+      "version": 3
+    },
+    {
+      "value": "exo-planet-camp",
+      "label": "exo-planet-camp",
+      "file": "exo-planet-camp.3draft",
+      "kind": "scene",
+      "bytes": 1149413,
+      "version": 3
+    },
+    {
+      "value": "gamedesk",
+      "label": "gamedesk",
+      "file": "gamedesk.3draft",
+      "kind": "scene",
+      "bytes": 1987,
+      "version": 3
     },
     {
       "value": "globe",
       "label": "Globe",
       "file": "globe.3draft",
       "kind": "scene",
-      "bytes": 1546377,
-      "version": 1
+      "bytes": 509842,
+      "version": 3
+    },
+    {
+      "value": "Hajocska",
+      "label": "Hajocska",
+      "file": "Hajocska.3draft",
+      "kind": "scene",
+      "bytes": 220981,
+      "version": 3
+    },
+    {
+      "value": "house-basic.3draft",
+      "label": "house-basic.3draft",
+      "file": "house-basic.3draft.3draft",
+      "kind": "scene",
+      "bytes": 5672,
+      "version": 3
     },
     {
       "value": "human",
       "label": "Low poly human",
       "file": "human.3draft",
       "kind": "scene",
-      "bytes": 16792,
-      "version": 1
+      "bytes": 8037,
+      "version": 3
+    },
+    {
+      "value": "island",
+      "label": "island",
+      "file": "island.3draft",
+      "kind": "scene",
+      "bytes": 4190,
+      "version": 3
+    },
+    {
+      "value": "island-light",
+      "label": "island-light",
+      "file": "island-light.3draft",
+      "kind": "scene",
+      "bytes": 11959,
+      "version": 3
     },
     {
       "value": "lark-4",
       "label": "LARK–4C — crew and cargo lander",
       "file": "lark-4.3draft",
       "kind": "scene",
-      "bytes": 512354,
-      "version": 2
+      "bytes": 265352,
+      "version": 3
     },
     {
       "value": "lark-4-cutaway",
       "label": "LARK–4C — cargo and quarters cutaway",
       "file": "lark-4-cutaway.3draft",
       "kind": "scene",
-      "bytes": 409255,
-      "version": 2
+      "bytes": 206705,
+      "version": 3
     },
     {
       "value": "lark-4-working",
       "label": "LARK–4 — construction",
       "file": "lark-4-working.3draft",
       "kind": "scene",
-      "bytes": 766066,
-      "version": 1
+      "bytes": 344415,
+      "version": 3
     },
     {
       "value": "lark-4c-accident",
       "label": "LARK–4C accident: the scene at the end of the story",
       "file": "lark-4c-accident.3draft",
       "kind": "scene",
-      "bytes": 1305118,
-      "version": 2
+      "bytes": 600473,
+      "version": 3
     },
     {
       "value": "lark-sos",
       "label": "LARK / S.O.S. - négy túlélő",
       "file": "lark-sos.3draft",
       "kind": "scene",
-      "bytes": 1837892,
-      "version": 2
+      "bytes": 793015,
+      "version": 3
+    },
+    {
+      "value": "lowpoly-inner",
+      "label": "lowpoly-inner",
+      "file": "lowpoly-inner.3draft",
+      "kind": "scene",
+      "bytes": 32094,
+      "version": 3
+    },
+    {
+      "value": "majdnem-porsche",
+      "label": "majdnem-porsche",
+      "file": "majdnem-porsche.3draft",
+      "kind": "scene",
+      "bytes": 12697,
+      "version": 3
     },
     {
       "value": "mechanics",
       "label": "Mechanics (hinge, rail, pivot, spring, group)",
       "file": "mechanics.3draft",
       "kind": "scene",
-      "bytes": 13985,
-      "version": 1
+      "bytes": 11623,
+      "version": 3
     },
     {
-      "value": "milkyway",
-      "label": "Milky Way (30 000 super-stars)",
-      "file": "milkyway.3draft",
+      "value": "pirate-ship-cute",
+      "label": "pirate-ship-cute",
+      "file": "pirate-ship-cute.3draft",
       "kind": "scene",
-      "bytes": 1534901,
-      "version": 2
+      "bytes": 92841,
+      "version": 3
+    },
+    {
+      "value": "pirate-ship-cute (1)",
+      "label": "pirate-ship-cute",
+      "file": "pirate-ship-cute (1).3draft",
+      "kind": "scene",
+      "bytes": 1910784,
+      "version": 3
     },
     {
       "value": "pomaz-csobanka-domborzat-drive",
       "label": "Pomáz–Csobánka drive with terrain (OSM + relief, 7 km, 560k faces — stress test)",
       "file": "pomaz-csobanka-domborzat-drive.3draft",
       "kind": "scene",
-      "bytes": 55091968,
-      "version": 1
+      "bytes": 24169234,
+      "version": 3
     },
     {
-      "value": "pomaz-csobanka-drive",
-      "label": "Pomáz–Csobánka drive (OSM, 7 km, 273k faces — stress test)",
-      "file": "pomaz-csobanka-drive.3draft",
+      "value": "R45-Rakodo",
+      "label": "R45-Rakodo",
+      "file": "R45-Rakodo.3draft",
       "kind": "scene",
-      "bytes": 27828183,
-      "version": 1
+      "bytes": 107175,
+      "version": 3
+    },
+    {
+      "value": "scene-2026-11-23-19-44",
+      "label": "scene-2026-11-23-19-44",
+      "file": "scene-2026-11-23-19-44.3draft",
+      "kind": "scene",
+      "bytes": 20276,
+      "version": 3
+    },
+    {
+      "value": "scene-2026-12-14-13-47",
+      "label": "scene-2026-12-14-13-47",
+      "file": "scene-2026-12-14-13-47.3draft",
+      "kind": "scene",
+      "bytes": 609706,
+      "version": 3
+    },
+    {
+      "value": "scene-2026-12-15-09-35",
+      "label": "scene-2026-12-15-09-35",
+      "file": "scene-2026-12-15-09-35.3draft",
+      "kind": "scene",
+      "bytes": 9990,
+      "version": 3
+    },
+    {
+      "value": "scene-2026-12-16-07-59",
+      "label": "scene-2026-12-16-07-59",
+      "file": "scene-2026-12-16-07-59.3draft",
+      "kind": "scene",
+      "bytes": 73759,
+      "version": 3
+    },
+    {
+      "value": "scene-2026-12-17-10-28",
+      "label": "scene-2026-12-17-10-28",
+      "file": "scene-2026-12-17-10-28.3draft",
+      "kind": "scene",
+      "bytes": 176650,
+      "version": 3
+    },
+    {
+      "value": "scene-2026-12-17-17-18",
+      "label": "scene-2026-12-17-17-18",
+      "file": "scene-2026-12-17-17-18.3draft",
+      "kind": "scene",
+      "bytes": 17351,
+      "version": 3
     },
     {
       "value": "service-bay-scaled",
       "label": "Service bay — crew and droid",
       "file": "service-bay-scaled.3draft",
       "kind": "scene",
-      "bytes": 1030715,
-      "version": 1
+      "bytes": 579506,
+      "version": 3
     },
     {
-      "value": "service-droid",
-      "label": "Service droid — 200 cm",
-      "file": "service-droid.3draft",
+      "value": "ship",
+      "label": "ship",
+      "file": "ship.3draft",
       "kind": "scene",
-      "bytes": 321991,
-      "version": 1
+      "bytes": 5188,
+      "version": 3
+    },
+    {
+      "value": "spider",
+      "label": "spider",
+      "file": "spider.3draft",
+      "kind": "scene",
+      "bytes": 15326,
+      "version": 3
     },
     {
       "value": "stars",
       "label": "Stars (500 nearest)",
       "file": "stars.3draft",
       "kind": "scene",
-      "bytes": 507715,
-      "version": 2
+      "bytes": 324590,
+      "version": 3
     },
     {
       "value": "stars-plain",
       "label": "Stars (300) + 100 galaxies (point glow)",
       "file": "stars-plain.3draft",
       "kind": "scene",
-      "bytes": 615300,
-      "version": 2
-    },
-    {
-      "value": "station-screen",
-      "label": "Station screen (a scene on a face)",
-      "file": "station-screen.3draft",
-      "kind": "scene",
-      "bytes": 2507,
-      "version": 1
-    },
-    {
-      "value": "station-technician",
-      "label": "Station technician — 170 cm",
-      "file": "station-technician.3draft",
-      "kind": "scene",
-      "bytes": 446017,
-      "version": 1
-    },
-    {
-      "value": "town",
-      "label": "Town (street plan, 62 parts)",
-      "file": "town.3draft",
-      "kind": "scene",
-      "bytes": 87408,
-      "version": 1
+      "bytes": 471660,
+      "version": 3
     },
     {
       "value": "tr74",
       "label": "TR-74 expedition module",
       "file": "tr74.3draft",
       "kind": "scene",
-      "bytes": 303010,
-      "version": 1
+      "bytes": 148953,
+      "version": 3
     },
     {
       "value": "UP-Explorer-cruise",
       "label": "UP Explorer / Cruise",
       "file": "UP-Explorer-cruise.3draft",
       "kind": "scene",
-      "bytes": 395656,
-      "version": 1
+      "bytes": 181871,
+      "version": 3
     },
     {
       "value": "UP-Explorer-cutaway",
       "label": "UP Explorer / Cutaway",
       "file": "UP-Explorer-cutaway.3draft",
       "kind": "scene",
-      "bytes": 257901,
-      "version": 1
+      "bytes": 119234,
+      "version": 3
     },
     {
       "value": "UP-Explorer-deployed",
       "label": "UP Explorer / Deployed",
       "file": "UP-Explorer-deployed.3draft",
       "kind": "scene",
-      "bytes": 674788,
-      "version": 1
+      "bytes": 319905,
+      "version": 3
+    },
+    {
+      "value": "wheek",
+      "label": "wheek",
+      "file": "wheek.3draft",
+      "kind": "scene",
+      "bytes": 5600,
+      "version": 3
     },
     {
       "value": "workshop",
       "label": "VR workshop (carve with bare hands)",
       "file": "workshop.3draft",
       "kind": "scene",
-      "bytes": 449969,
-      "version": 1
-    },
-    {
-      "value": "WU-3463-Wyoming-UP-3463",
-      "label": "WU-3463 — Wyoming UP 3463",
-      "file": "WU-3463-Wyoming-UP-3463.3draft",
-      "kind": "scene",
-      "bytes": 504538,
-      "version": 1
+      "bytes": 267930,
+      "version": 3
     },
     {
       "value": "wyoming-massing",
       "label": "WU-3463 Wyoming — principal masses",
       "file": "wyoming-massing.3draft",
       "kind": "scene",
-      "bytes": 181840,
-      "version": 2
+      "bytes": 90953,
+      "version": 3
     },
     {
       "value": "wyoming-open",
       "label": "Wyoming WU-3463 / Sector 7 — Dockside shift / interior cutaway",
       "file": "wyoming-open.3draft",
       "kind": "scene",
-      "bytes": 3831181,
-      "version": 2
-    },
-    {
-      "value": "game:fifth-percent",
-      "label": "Fifth Percent: the starship bridge in the Deep Sky",
-      "file": "fifth-percent-game.3draft",
-      "kind": "game",
-      "bytes": 501,
-      "group": "games (format 3draft-game)",
-      "version": 1
+      "bytes": 1789793,
+      "version": 3
     },
     {
       "value": "game:lark",
@@ -284,15 +419,6 @@
       "kind": "game",
       "bytes": 635,
       "group": "games (format 3draft-game)",
-      "version": 1
-    },
-    {
-      "value": "sky:trappist-1",
-      "label": "TRAPPIST-1 (7 planets, 40 ly)",
-      "file": "trappist-1-sky.3draft",
-      "kind": "sky",
-      "bytes": 1695,
-      "group": "sky catalogues (format 3draft-sky: sky.md)",
       "version": 1
     },
     {
