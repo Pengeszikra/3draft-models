@@ -349,6 +349,14 @@
       "version": 3
     },
     {
+      "value": "text-flight-demo",
+      "label": "Text flight: seven words (demo, Space plays)",
+      "file": "text-flight-demo.3draft",
+      "kind": "scene",
+      "bytes": 252700,
+      "version": 1
+    },
+    {
       "value": "tr74",
       "label": "TR-74 expedition module",
       "file": "tr74.3draft",
