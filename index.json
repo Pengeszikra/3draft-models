@@ -350,10 +350,10 @@
     },
     {
       "value": "text-flight-demo",
-      "label": "Text flight: seven words (demo, Space plays)",
+      "label": "Text flight: seven words (demo, plays by itself)",
       "file": "text-flight-demo.3draft",
       "kind": "scene",
-      "bytes": 252700,
+      "bytes": 252712,
       "version": 1
     },
     {
