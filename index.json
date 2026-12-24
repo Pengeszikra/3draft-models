@@ -357,6 +357,14 @@
       "version": 1
     },
     {
+      "value": "three-years-of-trust-demo",
+      "label": "Three years of trust: 37 stops (demo, plays by itself)",
+      "file": "three-years-of-trust-demo.3draft",
+      "kind": "scene",
+      "bytes": 14071022,
+      "version": 1
+    },
+    {
       "value": "tr74",
       "label": "TR-74 expedition module",
       "file": "tr74.3draft",
