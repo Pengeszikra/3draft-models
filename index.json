@@ -333,6 +333,14 @@
       "version": 3
     },
     {
+      "value": "spider-fly-car",
+      "label": "spider-fly-car",
+      "file": "spider-fly-car.3draft",
+      "kind": "scene",
+      "bytes": 1636807,
+      "version": 3
+    },
+    {
       "value": "stars",
       "label": "Stars (500 nearest)",
       "file": "stars.3draft",
@@ -347,6 +355,14 @@
       "kind": "scene",
       "bytes": 471660,
       "version": 3
+    },
+    {
+      "value": "sziget-zaro",
+      "label": "sziget",
+      "file": "sziget-zaro.3draft",
+      "kind": "scene",
+      "bytes": 17314194,
+      "version": 1
     },
     {
       "value": "text-flight-demo",
