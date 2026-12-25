@@ -229,6 +229,14 @@
       "version": 3
     },
     {
+      "value": "pirate-island",
+      "label": "terepkocka",
+      "file": "pirate-island.3draft",
+      "kind": "scene",
+      "bytes": 2650645,
+      "version": 2
+    },
+    {
       "value": "pirate-ship-cute",
       "label": "pirate-ship-cute",
       "file": "pirate-ship-cute.3draft",
