@@ -21,6 +21,14 @@
       "version": 3
     },
     {
+      "value": "benepesitett-fold",
+      "label": "benepesitett-fold",
+      "file": "benepesitett-fold.3draft",
+      "kind": "scene",
+      "bytes": 18470251,
+      "version": 3
+    },
+    {
       "value": "betterman",
       "label": "Betterman (pose him: J)",
       "file": "betterman.3draft",
