@@ -18,6 +18,10 @@ https://pengeszikra.github.io/3draft-models/
 - `modular-characters/`: the ready-made modular characters and module sheets (`.3draft`), with their SVG previews.
 - `authoring/`: the working files the LARK–4 / LARK–4C stories were made from (journal, verification data, tutorial pages). They are kept for the record; the programs do not load them.
 
+File names are English and have no spaces (`seaside-cafe.3draft`): the name is also the address, `?scene=seaside-cafe`. The file's own `name` is the same; the readable English text goes into the `label` in `index.json`.
+
+Renaming a model: add its old name to `aliases.json` (`"old": "new"`). The index then carries it as `aliases`, `?scene=old` still opens in Spider Paint, and the published site also serves `old.3draft`; the scene lists show only the new name.
+
 ## The catalogue: `index.json`
 
 ```json
@@ -66,4 +70,4 @@ A release stops, and changes nothing, when a `.3draft` file is not valid JSON, h
 
 MIT © 2026 Vívó Péter, except:
 
-- `pomaz-csobanka-drive.3draft` and `pomaz-csobanka-domborzat-drive.3draft` (the same with the terrain's relief, 337 tiles, 560k faces): map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) (its `metadata` names the source). A real-scale (metres) stress test: 7.4 × 5 km of Pomáz and Csobánka, 314 tiles, 273k faces.
+- `pomaz-csobanka-terrain-drive.3draft`: map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) (its `metadata` names the source). A real-scale (metres) stress test: 7.4 × 5 km of Pomáz and Csobánka with the terrain's relief, 337 tiles, 560k faces.

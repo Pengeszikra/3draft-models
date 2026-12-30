@@ -45,6 +45,7 @@ jobs:
           mkdir -p _site
           rsync -a --exclude .git --exclude .github --exclude tools --exclude .lfs-files --exclude _site --exclude package.json ./ _site/
           touch _site/.nojekyll
+          node tools/alias-files.mjs _site
           du -sh _site
       - uses: actions/upload-pages-artifact@v3
         with:

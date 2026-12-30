@@ -13,6 +13,8 @@
 //          `title` or `metadata.title`, else the file name
 //   group  a folder's name (modular-characters → "modular characters"), or the games', skies' or stories' group
 //   bytes  the size; version: the file's own `version` (for a later format change: the readers can pick what they know)
+// aliases.json holds the old names of renamed models ({ old value: new value }): the index carries it as `aliases`, so old
+// links still open (the programs look a missing name up there; the Pages workflow also serves the old file names).
 // Order: the root's scenes, the folders' scenes, then games, skies, stories; by value inside (case does not count).
 import { readdirSync, readFileSync, statSync, writeFileSync, existsSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
@@ -102,7 +104,13 @@ export const buildIndex = (root = ROOT) => {
     if (values.has(e.value)) errors.push(`${e.file} and ${values.get(e.value)} would both be "${e.value}"`);
     values.set(e.value, e.file);
   }
-  const index = { ...HEAD, base: old.base ?? HEAD.base, about: old.about ?? HEAD.about, scenes };
+  const aliasFile = join(root, 'aliases.json');
+  const aliases = existsSync(aliasFile) ? JSON.parse(readFileSync(aliasFile, 'utf8')) : {};
+  for (const [was, now] of Object.entries(aliases)) {
+    if (values.has(was)) errors.push(`aliases.json: "${was}" is also a model of its own`);
+    if (!values.has(now)) errors.push(`aliases.json: "${was}" points to "${now}", which is not in the library`);
+  }
+  const index = { ...HEAD, base: old.base ?? HEAD.base, about: old.about ?? HEAD.about, scenes, ...(Object.keys(aliases).length ? { aliases } : {}) };
   return { index, old, errors };
 };
 
