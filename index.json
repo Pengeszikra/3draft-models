@@ -213,6 +213,22 @@
       "version": 1
     },
     {
+      "value": "pengeszikra",
+      "label": "Pengeszikra: the low-poly speaker, full figure",
+      "file": "pengeszikra.3draft",
+      "kind": "scene",
+      "bytes": 80079,
+      "version": 3
+    },
+    {
+      "value": "pengeszikra-head",
+      "label": "Pengeszikra: head and shoulders",
+      "file": "pengeszikra-head.3draft",
+      "kind": "scene",
+      "bytes": 35392,
+      "version": 3
+    },
+    {
       "value": "pirate-island",
       "label": "Pirate island terrain cube",
       "file": "pirate-island.3draft",
